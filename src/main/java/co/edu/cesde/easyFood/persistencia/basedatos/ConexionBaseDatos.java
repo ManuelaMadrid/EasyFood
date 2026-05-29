@@ -13,7 +13,7 @@ public class ConexionBaseDatos {
     // Datos para conectarse a MySQL
     private static final String URL = "jdbc:mysql://localhost:3306/easyfood";
     private static final String USUARIO = "root";
-    private static final String CONTRASENA = "teodoro0830";
+    private static final String CONTRASENA = "TU_CONTRASENA_AQUI"; // cambiar antes de ejecutar
 
     private ConexionBaseDatos() {
         try {
